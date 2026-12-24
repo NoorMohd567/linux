@@ -12,25 +12,7 @@ Key Directories in Linux:
 
 Here’s a breakdown of the most important directories you’ll come across in Linux:
 
-/
-├── bin/               # Essential binaries (commands)
-├── boot/              # Bootloader files
-├── dev/               # Device files
-├── etc/               # System configuration files
-├── home/              # User home directories
-├── lib/               # Shared libraries
-├── media/             # Mount point for removable devices
-├── mnt/               # Mount point for temporarily mounted filesystems
-├── opt/               # Optional software packages
-├── proc/              # Virtual files for kernel and system information
-├── root/              # Root user's home directory
-├── run/               # Runtime data for processes
-├── sbin/              # System binaries (administrative commands)
-├── srv/               # Service data
-├── sys/               # Kernel and system information
-├── tmp/               # Temporary files
-├── usr/               # User programs, libraries, documentation
-└── var/               # Variable files like logs, spool files
+![alt text](image-1.png)
 
 1. / (Root)
 This is the starting point of the Linux file system. All files and directories are stored within the root directory. Only the root user has full access to this directory, making it a critical part of your system.
