@@ -1,0 +1,16 @@
+- name: roboshop instances management
+  hosts: local
+  connection: local
+  vars:
+    # instances: ["mongodb", "redis", "mysql", "rabbitmq", "frontend"]
+    image_id: ami-0055977a6e828a4f4
+    # domain_name: nirfaws.online
+    # action: create
+  tasks:
+  - name: launching/creating ec2 instances
+    amazon.aws.ec2_instance:
+      name: "roboshop-mysql"
+      instance_type: t3.micro
+      image_id: "{{ image_id }}"
+      region: us-east-1
+      security_groups: default
